@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let pattern=/world/;
+        // console.log(pattern)
+
+        // let pattern1=new RegExp("world")
+        // console.log(pattern1)
+
+        //test
+        // document.write(pattern.test("hello world")+"<br>")
+        // document.write(pattern.test("good morning")+"<br>")
+
+        //match
+        // let word="i love java"
+        // console.log(word.match(/java/))
+
+        //search
+        // let word1="i love java script"
+        // let result=word1.search(/java/)
+        // console.log(result)
+
+        //replace
+    //     let word2="i love java "
+    //     let result2=word2.replace(/java/,"python")
+    //     console.log(result2)
+
+    // i tag
+    // let p=/JavaScript/ig
+    // let txt="i love javascript and javascript is scripting language"+"<br>"
+    // document.write(txt.match(p))
+    
+
+    let text=" i have 10 books and 20 pens"
+    let result =text.match(/\d+/g)
+    console.log(result)
+
+
+    let a=/[^ball]/;
+    console.log(a.test("apple"))//true
+    console.log(a.test("ball"))//false
+    console.log(a.test("dog"))//true
+
+    let a1=/[a-z]/
+    console.log(a1.test("hello"))//true
+    console.log(a1.test("HELLO"))//false
+
+    let a2=/[0-9]/
+    console.log(a2.test("Student123"))//true
+    console.log(a2.test("Student"))//false
+
+    let b=/ab*/
+    console.log(b.test("a"))//true
+    console.log(b.test("ab"))//true
+    console.log(b.test("abb"))//true
+
+    let b1=/ab+/
+    console.log(b1.test("a"))//false
+    console.log(b1.test("ab"))//true
+    console.log(b1.test("abbb"))//true
+
+
+    let c=/colou?r/
+    console.log(c.test("color"))//true
+    console.log(c.test("colour"))//true
+     </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // for loop
+
+        // let i=1;
+        // for(i=1;i<=10;i++){
+        //     document.write(i+"<br>")
+        // }
+
+
+        //while loop
+
+        // let i=0;
+        // while(i<=15){
+        //     document.write(i+"<br>")
+        //     i++
+        // }
+
+
+        //do-while
+
+        let i=15;
+        do{
+            document.write(i+"<br>")
+            i++
+        }
+        while(i<=10)
+
+        //for in loop
+
+        let person = {name:"Rahul",age:21,salary:25000}
+        for(let key in person){
+            console.log(key + " : " +person[key])
+        }
+
+
+
+
+        //break statement is used to stop a loop immedietly even if the condition is true
+        //continue statement is used to skip the curreent loop and skip to next loop
+
+
+        //break
+        for(let i=1;i<=10;i++){
+            if(i==5){
+                break;
+            }
+            document.write(i+"<br>")
+        }
+
+        //continue
+
+        for(let i=1;i<=10;i++){
+            if(i==5){
+                continue;
+            }
+            document.write(i+"<br>")
+            
+        }
+
+        
+
+
+    </script>
+</body>
+</html>

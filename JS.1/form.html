@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myForm">
+
+        <label for="name">Name</label>
+        <input type="text" id="name">
+        <br><br>
+
+        <label for="email">Email</label>
+        <input type="text" id="email">
+        <br><br>
+
+        <label for="password" >Password</label>
+        <input type="password" id="password">
+        <br><br>
+
+        <label for="confirmed password">Confirm Password</label>
+        <input type="password" id="confirmpassword">
+        <br><br>
+
+        <label for="phno">Phone Number</label>
+        <input type="text" id="Phone">
+        <br><br>
+
+
+        <button id="submit">Register</button>
+
+
+    </form>
+
+    <p id="msg" style="color:red;"></p>
+    <p id="success" style="color: green;"></p>
+
+
+
+    <script>
+
+        const form=document.getElementById("myForm")
+        form.addEventListener("submit",function(event){
+            event.preventDefault();
+
+            const name=document.getElementById("name").value.trim();
+            const email=document.getElementById("email").value.trim();
+            const password=document.getElementById("password").value;
+            const confirmpassword=document.getElementById("confirmpassword").value;
+            const phoneno=document.getElementById("Phone").value;
+
+            const message=document.getElementById("msg");
+            const successfull=document.getElementById("success")
+
+            if(name===""){
+                message.textContent="Name is required";
+                return;
+            }
+            if(name.length<3){
+                message.textContent="name must required atleast 3 characters"
+                return;
+            }
+
+            if(email===" "){
+                message.textContent="Email is required"
+                return;
+            }
+
+            if(!email.includes("@")||!email.includes(".")){
+                message.textContent="Enter a valid email id"
+                return;
+            }
+
+            if(password.length<8){
+                message.textContent="Password contains atleast 8 characters"
+                return
+            }
+
+            if(confirmpassword!==password){
+                message.textContent="password is not matching"
+                return;
+            }
+
+            if(phoneno.length!==10|| isNaN(phoneno)){
+                message.textContent="Enter a valid 10 digit number"
+                return;
+            }
+            successfull.textContent="Registration successfull..."
+
+            
+
+        })
+
+
+
+
+    </script>
+
+
+
+    <!-- <form name="myForm" onsubmit="return validateForm()">
+    <input type="text" name="fname">
+    <input type="submit" value="Submit">
+    </form>
+
+    <p id="msg" style="color: red;"></p> -->
+
+    <!-- <script>
+         
+        function validateForm(){
+            let x=document.forms["myForm"]["fname"].value;
+            if(x==""){
+                document.getElementById("msg").innerText="Name must be filled out"
+                return false
+            }
+            document.getElementById("msg").innerText="Form submitted Successfully";
+            return true;
+        }
+    </script> -->
+
+
+<!-- validate Numeric input -->
+
+<!-- <input id="numb">
+<button type="button" onclick="myFunction()">Submit</button>
+<p id="demo" style="color: red;"></p>
+<script>
+
+    function myFunction(){
+        let x=document.getElementById("numb").value;
+        let text;
+        if(isNaN(x)||x<1||x>10){
+            text="Input not valid";
+        }else{
+            text="Input OK";
+        }
+        document.getElementById("demo").innerHTML=text
+    } -->
+
+
+
+</script>
+</body>
+</html>

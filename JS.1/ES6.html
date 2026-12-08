@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //template literals
+
+        //1
+
+        // let name="sneha"
+        // let age=24;
+
+        // let message="my name is "+name+" and iam "+age+"years old"
+        // console.log(message)
+
+        // let message1=`My name is ${name} and iam ${age} years old`
+        // console.log(message1)
+
+        //2
+
+        // let a=10;
+        // let b=90;
+
+        // let sum=`${a+b}`;
+        // console.log(sum)
+
+        //3
+
+        // let msg=`hello Anu,
+        // Welcome to JavaScript Let's learn ES6 features`
+        // console.log(msg)
+
+
+        //4
+
+        // let colors=["red","orange","blue"]
+        // let [first,second,third]=colors
+
+        // console.log(first)
+        // console.log(second)
+        // console.log(third)
+
+
+        //5
+
+        // let numbers=[100,200]
+        // let [a,b]=numbers;
+        // console.log(a)
+        // console.log(b)
+
+        // let numbers=[100]
+        // let [a,b=200]=numbers
+        // console.log(a)
+        // console.log(b)
+//Destructing
+        //6
+
+        // let colors=["red","orange","blue"]
+        // let [first,third]=colors
+        // console.log(first)
+        // console.log(third)
+
+
+        //7
+
+        // let student={
+        //     name:"karti",
+        //     age:24
+        // }
+
+        // let {name,age}=student;
+        // console.log(name)
+        // console.log(age)
+
+
+
+        //8
+
+        // let students={
+        //     name1:"ali"
+        // }
+
+        // let {name1,age1=24}=students
+        // console.log(name1)
+        // console.log(age1)
+
+
+        //spread operator
+
+        //9
+
+        // let original=[10,70,56]
+        // let copy=[...original]
+        // console.log(copy)
+
+
+        // let a=[6,8,9,0]
+        // let b=[3,1,2,4]
+
+        // let c=[...a,...b]
+        // console.log(c)
+
+        // let numbers=[20,30]
+        // let updated=[10,...numbers,40]
+        // console.log(updated)
+
+
+
+        //objects
+        //10
+
+        // let stud={
+        //     age:20,
+        //     name:"ramees"
+        // }
+
+        // let updatedstud={
+        //     ...stud,
+        //     place:"kochi",
+        //     age:21
+        // }
+
+        // console.log(updatedstud)
+
+
+
+        //rest operator
+
+        // let numbers1=[10,20,30,40,50]
+
+        // let[first,second,...r]=numbers1
+
+        // console.log(first)
+        // console.log(second)
+        // console.log(r)
+
+
+        //11
+
+        // function add(...numbers){
+        //     return numbers.reduce((sum,n)=>sum+n,0);
+        // }
+
+        // console.log(add(10,20))
+        // console.log(add(10,20,30,40,))
+
+
+
+        // let student1={
+        //     n:"raya",
+        //     age:22,
+        //     place:"beypore"
+        // }
+
+        // let{n,...otherdetails}=student1
+        // console.log(n)
+        // console.log(otherdetails)
+
+
+
+
+
+
+
+
+        //Default parameters
+
+
+        //1
+
+
+        // function greet(name){
+        //     console.log("Hello"+name)
+        // }
+        // greet("Sneha")
+        // greet()
+
+
+        // function greet1(name1="Student"){
+        //     console.log("Hello"+name1)
+        // }
+        // greet1("Sneha")
+        // greet1()
+        // greet1(undefined)
+        // greet1(null)
+
+
+
+        //2
+
+
+        function calculateTotal(price,quantity=1){
+            let total=price*quantity
+            console.log("Total: "+total)
+        }
+        calculateTotal(100,5)
+        calculateTotal(100)
+
+
+
+
+
+    </script>
+</body>
+</html>

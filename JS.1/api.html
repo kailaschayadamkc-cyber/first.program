@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //fetch("API_URL")
+
+        //Sends a request to the specified API URL
+
+        // fetch("https://jsonplaceholder.typicode.com/users")
+        // //recieves the server response and converts the response and convert the response body into java script data
+
+        // .then(function(response){
+        //     return response.json();
+        // })
+        // //display the recieved data
+        // .then(function(data){
+        //     console.log(data);
+        // })
+
+        // //Handles network errors and other rejected promise errors
+        // .catch(function(error){
+        //     console.log(error);
+        // })
+
+
+        // fetch using async
+
+        // async function getUsers(){
+        //     try {
+        //         let response = await fetch("https://jsonplaceholder.typicode.com/users");
+                
+        //         let data = await response.json();
+
+        //         console.log(data);
+        //     }
+
+        //     catch(error){
+
+        //         console.log("Error",error);
+
+        //     }
+        // }
+        // getUsers();
+
+
+
+        //parse-conver json format into javaScript string
+
+        // let jsonData='{"name":"Rahul","age":22}';
+
+        // let student=JSON.parse(jsonData)
+
+        // console.log(student)
+
+        // console.log(student.name)
+
+        // console.log(student.age);
+
+
+        //Stringify-it covert an object into json format
+
+        let Student1= {
+            name:"Rahul",
+            age:22,
+            department:"ECE"
+        };
+
+        let jsonData1 = JSON.stringify(Student1);
+
+        console.log(jsonData1);
+        console.log(typeof Student1);
+        console.log(typeof jsonData1);
+
+
+    </script>
+</body>
+</html>

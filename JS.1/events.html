@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <button id="btn">Click me</button> -->
+
+    <!-- <form id="myForm">
+        Name:
+        <input type="text" id="name">
+        <br><br>
+
+        Email:
+        <input type="email" id="email">
+        <br><br>
+
+        <button type="submit">Register</button>
+        
+        <form> -->
+
+            <!-- <input type="text" id="username">
+            <p id="result"></p> -->
+
+
+            <input type="text" id="name">
+
+
+    <script>
+
+        // let button=document.getElementById("btn")
+        // button.addEventListener("click",function(){
+
+        //     document.write("Submitted successlly!.....")
+        // })
+
+        // let form=document.getElementById("myForm")
+        // form.addEventListener("submit",function(event){
+        //     event.preventDefault();
+        //     alert("Form Submitted successfully")
+
+        // })
+
+
+
+        // let username=document.getElementById("username")
+        // username.addEventListener("input",function(){
+        //     document.getElementById("result").innerHTML=username.value 
+
+        // })
+
+
+
+
+        let name=document.getElementById("name")
+        name.addEventListener("focus",function(){
+            console.log("Input field is active")
+        })
+        name.addEventListener("blur",function(){
+            console.log("Input field is inactive")
+        })
+    </script>
+</body>
+</html>

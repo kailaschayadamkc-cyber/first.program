@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //1
+       let a= /\d/.test("abc123")
+       console.log(a)
+       //2
+       let b= /\d/.test("abc")
+       console.log(b)
+
+       //3
+       console.log(/\D/.test("abc123"))
+       console.log(/\D/.test("123"))
+       console.log(/\w/.test("hello_123"))
+       console.log(/\w/.test("@@@"))
+       console.log(/\w/.test(""))
+       console.log(/^\w+$/.test("rahul kumar"))
+       console.log(/\W/.test("hello@"))
+
+
+    </script>
+</body>
+</html>

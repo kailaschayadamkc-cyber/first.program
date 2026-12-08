@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+//callback
+        // function greet(name){
+        //     console.log("hi"+name)
+        // }
+
+        // function student(callback){
+        //     callback("aadhish")//greet("aadhish")
+        //     callback(80)
+        //     console.log("hello.....")
+        // }
+
+        // function marks(n){
+        //     console.log("marks:"+n);
+        // }
+
+        // student(greet)
+        // student(marks)
+
+//callback using set timout
+
+// console.log("start");
+
+// setTimeout(function(){
+//     console.log("Aftr 2 sec")
+// },2000)
+// console.log("End")
+
+
+
+//callback with Arrow function
+
+// function process(callback){
+//     callback();
+// }
+// process(()=>{
+//     console.log("Arrow function callback executed")
+// })
+
+
+//callack hell
+
+
+// setTimeout(function(){
+//     console.log("step1");
+
+//     setTimeout(function(){
+//         console.log("step2")
+
+//         setTimeout(function(){
+//             console.log("step3")
+//         },1000)
+//     },3000)
+// },5000)
+
+
+
+
+
+//promise
+
+
+// let myPromise=new Promise(function(resolve,reject){
+//     let success= true;
+
+//     if (success){
+//         resolve("order delivered successfully")
+//     }
+//     else {
+//         reject("Order failed")
+//     }
+// });
+
+// myPromise.then(function(result){
+//     console.log(result)
+// })
+// .catch(function(error){
+//     console.log(error)
+// })
+
+
+//promise using set timeout
+
+// let myPromise1=new Promise(function(resolve,reject){
+//     setTimeout(function(){
+//         resolve("Data Recieved Successfully");
+//     },3000)
+// });
+
+// myPromise1.then(function(result){
+//     console.log(result)
+// });
+
+
+async function greet(){
+    return "Hello Students";
+}
+
+console.log(greet());
+
+greet().then(function(result){
+    console.log(result)
+})
+
+
+
+// function getData(){
+//     return new Promise(function(resolve,reject){
+//         setTimeout(function(){
+//             resolve("Student data recieved");
+//         },3000);
+//     });
+// }
+
+// async function displayData(){
+//     console.log("Start");
+
+//     let result=await getData();
+//     console.log(result)
+//     console.log("End");
+// }
+// displayData();
+    </script>
+</body>
+</html>
